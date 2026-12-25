@@ -1,0 +1,40 @@
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Кэш Python и тестов
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Результаты сборки
+build/
+dist/
+*.spec
+*.exe
+
+# Временные файлы Qt
+*.qmlc
+*.jsc
+*.rcc
+
+# Логи и системные файлы
+*.log
+.DS_Store
+Thumbs.db
+
+# Файлы IDE и редакторов
+.idea/
+.vscode/
+*.swp
+
+# Локальные базы SQLite и журналы транзакций
+*.db
+*.sqlite
+*.sqlite3
+*.db-*
+*.sqlite-*
+*.sqlite3-*
