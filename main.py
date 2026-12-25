@@ -1,6 +1,7 @@
 import sys
 
-from PyQt5.QtWidgets import QApplication, QMainWindow, QMessageBox, QTabWidget
+from PyQt5.QtCore import Qt
+from PyQt5.QtWidgets import QApplication, QLabel, QMainWindow, QMessageBox, QTabWidget
 from sqlalchemy.exc import SQLAlchemyError
 
 from chart_tab import ChartTab
@@ -21,6 +22,10 @@ class MainWindow(QMainWindow):
         self.tabs.addTab(self.chart_tab, "Диаграмма")
         self.input_tab.record_saved.connect(self.chart_tab.reload_years)
         self.setCentralWidget(self.tabs)
+
+        self.name_label = QLabel("Разработчик: Киселева Оксана Витальевна")
+        self.name_label.setAlignment(Qt.AlignCenter)
+        self.statusBar().addPermanentWidget(self.name_label)
 
 
 def main():
